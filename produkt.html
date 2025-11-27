@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produktseite</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+    <script src="resize.js"></script>
+    <script src="produktseiten.js"></script>
+</head>
+<body>
+    <header id="mainHeader">
+        <a href="index.html" id="mainLogo" tabindex="1"><img src="bilder/hochschule-trier2248.logowik.com.webp" alt="Logo"></a>
+        <div id="centralLogo">
+            <img src="bilder/hochschule_logo.png" alt="Logo">
+            <nav>
+                <ul>
+                    <li><a href="index.html#new" id="neuUndHighlights" tabindex="2">Neues und Highlights</a></li>
+                    <li><a href="index.html#herren" tabindex="2">Herren</a></li>
+                    <li><a href="index.html#damen" tabindex="2">Damen</a></li>
+                    <li><a href="index.html#kinder" tabindex="2">Kinder</a></li>
+                    <li id="sale_nav"><a href="index.html#sale" id="sortier_button_sale" tabindex="2">%Sale</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div id="search">
+            <form>
+                <input type="text" name="search" placeholder="Suchen" tabindex="3">
+                <button type="submit" tabindex="3"><i class="fa fa-search"></i></button>
+            </form>
+
+            <!-- Dropdown-Menü -->
+            <div class="dropdown">
+                <i class="fa fa-user" id="user_profile_button" tabindex="4"></i>
+                <div class="dropdown-menu">
+                    <a href="login.php" id="dropdown_login_button">Login</a>  
+                    <a href="Dein_Konto.html">Dein Konto</a> 
+                    <a href="bestellungen.html">Bestellungen</a>
+                    <a href="Bestellungen.html">Artikel zurückschicken</a>
+                    <a href="hilfe.html">Hilfe</a>
+                </div>
+            </div>
+
+            <a href="cart.html"><i class="fa fa-shopping-cart" aria-hidden="true"></i></a>
+        </div>
+    </header>
+    <div id="balken">
+        <a href="index.html" id="collapsedMainLogo"><img src="bilder/hochschule-trier2248.logowik.com.webp" alt="Logo" id="collapsedMainLogoImage"></a>
+        <i class="fa fa-bars" id="hamburgerButton" tabindex="1"></i>
+        <div id="collapsedMenu">
+            <div id="collapsedHeader">
+                <img src="bilder/hochschule_logo.png" alt="Logo" id="collapsedLogo" onclick="window.location.href='index.html'">
+                <h2 id="collapsedCloseButton">X</h2>
+            </div>
+            <div id="collapsedMenuList">
+                <ul id="collapsedMenuListSettings">
+                    <li>Verwaltung</li>
+                    <li><a href="Dein_Konto.html" id="collapsedMenuEntryKonto">Dein Konto</a></li>
+                    <li><a href="bestellungen.html" id="collapsedMenuEntryBestellungen">Bestellungen</a></li>
+                    <li><a href="cart.html">Warenkorb</a></li>
+                </ul>
+                <ul id="collapsedMenuListUl">
+                    <li>Kategorien</li>
+                    <li><a href="index.html#alles" id="sortier_button_alles_c" class="collapsedMenuEntry">Alles entdecken</a></li>
+                    <li><a href="index.html#tshirts" id="sortier_button_tshirts_c" class="collapsedMenuEntry">T-Shirts & Polos</a></li>
+                    <li><a href="index.html#flaschen" id="sortier_button_flaschen_c" class="collapsedMenuEntry">Flaschen</a></li>
+                    <li><a href="index.html#hoodies" id="sortier_button_hoodies_c" class="collapsedMenuEntry">Sweatshirts & Hoodies</a></li>
+                    <li><a href="index.html#huete" id="sortier_button_huete_c" class="collapsedMenuEntry">Hüte & Mützen</a></li>
+                </ul>
+            </div>
+        </div>
+    </div>
+    <main>
+        <div id="main_nav_sort">
+            <ul>
+                <li id="man_nav_sort_ueberschrift">Kategorien</li>
+                <li><a href="index.html#alles" id="sortier_button_alles">Alles entdecken</a></li>
+                <li><a href="index.html#tshirts" id="sortier_button_tshirts">T-Shirts & Polos</a></li>
+                <li><a href="index.html#flaschen" id="sortier_button_flaschen">Flaschen</a></li>
+                <li><a href="index.html#hoodies" id="sortier_button_hoodies">Sweatshirts & Hoodies</a></li>
+                <li><a href="index.html#huete" id="sortier_button_huete">Hüte & Mützen</a></li>
+            </ul>
+        </div>
+        <section id="product_page_container">
+            <!--Bereich wird durch Java Script gefüllt; siehe produktseiten.js-->
+        </section>
+        <aside id="product_buy_container">
+            <h1>Kaufen</h1>
+            <h2>24,85€</h2>
+            <p>Ursprünglich: <s>29,95€</s><span class="rabatt-prozent"> -17%</span></p>
+            <form id="addToCartForm">
+                <label for="size" id="size_label">Größe:</label>
+                <select name="size" id="size" tabindex="1">
+                    <option value="S">S</option>
+                    <option value="M">M</option>
+                    <option value="L">L</option>
+                    <option value="L">XL</option>
+                </select>
+                <label for="color">Farbe:</label>
+                <select name="color" id="color" tabindex="2">
+                    <option value="Schwarz">Schwarz</option>
+                    <option value="Weiß">Weiß</option>
+                    <option value="Rot">Rot</option>
+                    <option value="Blau">Blau</option>
+                </select>
+                <button onclick="" type="submit" id="addToCart" tabindex="3">In den Warenkorb</button>
+            </form>
+        </aside>
+    </main>
+</body>
+</html>
